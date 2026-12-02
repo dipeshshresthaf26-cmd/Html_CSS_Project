@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop Handicrafts — ShopEase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Top Scrolling Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Store Announcements">
+    <p class="scrolling-text">Free delivery over Rs. 2,000 across Nepal &bull; Handcrafted Pashmina, Dhaka &amp;
+      Brassware &bull; Up to 25% Off Festive Craft Collection</p>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>ShopEase</span>
+      </a>
+
+      <form class="search-form" action="products.html" method="get" role="search">
+        <label for="site-search" class="sr-only">Search South Asian handicrafts</label>
+        <input id="site-search" class="search-input" type="search" name="q"
+          placeholder="Search Pashmina, Dhaka, bowls..." />
+      </form>
+
+      <div class="nav-controls">
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="has-dropdown">
+              <a href="products.html">Categories &#9662;</a>
+              <ul class="dropdown-menu">
+                <li><a href="products.html">Pashmina &amp; Shawls</a></li>
+                <li><a href="products.html">Dhaka &amp; Handloom</a></li>
+                <li><a href="products.html">Singing Bowls &amp; Brass</a></li>
+                <li><a href="products.html">Terracotta &amp; Pottery</a></li>
+                <li><a href="products.html">Wood Carvings</a></li>
+              </ul>
+            </li>
+            <li><a href="products.html" aria-current="page">Shop</a></li>
+            <li><a href="product-detail.html">Featured Craft</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
+        </nav>
+
+        <a href="cart.html" class="cart-link" aria-label="Shopping Cart with 3 items">
+          <span>Cart</span>
+          <span class="cart-badge">3</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="catalog-toolbar">
+      <h1>All South Asian Handicrafts</h1>
+      <div class="sort-control">
+        <label for="sort-products">Sort by:</label>
+        <select id="sort-products" class="sort-select" name="sort">
+          <option value="featured">Featured</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="newest">Newest Arrivals</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="catalog-layout">
+      <!-- Sidebar Filters -->
+      <aside class="filter-panel" aria-label="Product Filters">
+        <h2>Filters</h2>
+
+        <div class="filter-group">
+          <h3>Craft Brand / Guild</h3>
+          <label><input type="checkbox" name="brand" value="himalayan-loom" /> Himalayan Loom Guild</label>
+          <label><input type="checkbox" name="brand" value="patan-metals" /> Patan Metal Artisans</label>
+          <label><input type="checkbox" name="brand" value="bhaktapur-clay" /> Bhaktapur Clay Works</label>
+          <label><input type="checkbox" name="brand" value="palpa-dhaka" /> Palpa Dhaka Collective</label>
+        </div>
+
+        <div class="filter-group">
+          <h3>Price Range</h3>
+          <label><input type="radio" name="priceRange" value="under-1500" /> Under Rs. 1,500</label>
+          <label><input type="radio" name="priceRange" value="1500-3500" /> Rs. 1,500 &ndash; Rs. 3,500</label>
+          <label><input type="radio" name="priceRange" value="over-3500" /> Over Rs. 3,500</label>
+        </div>
+
+        <div class="filter-group">
+          <h3>Max Price Slider</h3>
+          <label for="max-price-range" class="sr-only">Maximum price in rupees</label>
+          <input id="max-price-range" type="range" min="500" max="7000" step="100" value="5000" />
+          <div class="range-bounds">
+            <span>Rs. 500</span>
+            <span>Rs. 7,000</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- 12 Handicraft Product Cards -->
+      <section aria-label="Handicraft Products">
+        <div class="shop-grid">
+          <article class="shop-card">
+            <div class="shop-img-wrap">
+              <span class="discount-tag">-20%</span>
+              <a href="product-detail.html">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe6orWFQtlBgFxvP4Ym5oYClDXhd36oru9MqxsGe1NfQ&s=10"
+                  alt="Pure Himalayan Pashmina Shawl" />
+              </a>
+              <button type="button" class="slide-cart-btn">Add to Cart</button>
+            </div>
+            <div class="shop-card-info">
+              <h3><a href="product-detail.html">Pure Himalayan Pashmina Shawl</a></h3>
+              <div class="rating-stars" aria-label="Rating ★★★★★">★★★★★</div>
+              <div class="price-compare">
+                <del>Rs. 6,000</del>
+                <strong>Rs. 4,800</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-img-wrap">
+              <span class="discount-tag">-20%</span>
+              <a href="product-detail.html">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2Lefp3xAYTuDNlvLMsVlJeEWkjsfhTDnhRL6CIaJ_eg&s=10"
+                  alt="Handloom Palpa Dhaka Shawl" />
+              </a>
+              <button type="button" class="slide-cart-btn">Add to Cart</button>
+            </div>
+            <div class="shop-card-info">
+              <h3><a href="product-detail.html">Handloom Palpa Dhaka Shawl</a></h3>
+              <div class="rating-stars" aria-label="Rating ★★★★★">★★★★★</div>
+              <div class="price-compare">
+                <del>Rs. 2,300</del>
+                <strong>Rs. 1,850</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-img-wrap">
+              <span class="discount-tag">-20%</span>
+              <a href="product-detail.html">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-KyIDoGhXlHuDNpWK3_mcZ8LcsXsSTlGdY5Jc97sFcQ&s=10"
+                  alt="Patan 7-Metal Singing Bowl" />
+              </a>
+              <button type="button" class="slide-cart-btn">Add to Cart</button>
+            </div>
+            <div class="shop-card-info">
+              <h3><a href="product-detail.html">Patan 7-Metal Singing Bowl</a></h3>
+              <div class="rating-stars" aria-label="Rating ★★★★★">★★★★★</div>
+              <div class="price-compare">
+                <del>Rs. 4,250</del>
+                <strong>Rs. 3,400</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-img-wrap">
+              <span class="discount-tag">-20%</span>
+              <a href="product-detail.html">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO_FgsCkgMGn5U7H1zGAC3hDCEUdsLLyHXmuxyryYaXQ&s"
+                  alt="Bhaktapur Terracotta Clay Planter" />
+              </a>
+              <button type="button" class="slide-cart-btn">Add to Cart</button>
+            </div>
+            <div class="shop-card-info">
+              <h3><a href="product-detail.html">Bhaktapur Terracotta Clay Planter</a></h3>
+              <div class="rating-stars" aria-label="Rating ★★★★☆">★★★★☆</div>
+              <div class="price-compare">
+                <del>Rs. 1,180</del>
+                <strong>Rs. 950</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-img-wrap">
+              <span class="discount-tag">-20%</span>
+              <a href="product-detail.html">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM8ql5q3_jAKRf0Q6aJuHsUvIDhHStIhVqlJjwMYXh5w&s=10"
+                  alt="Hand-Carved Sal Wood Mandala" />
+              </a>
+              <button type="button" class="slide-cart-btn">Add to Cart</button>
+            </div>
+            <div class="shop-card-info">
+              <h3><a href="product-detail.html">Hand-Carved Sal Wood Mandala</a></h3>
+              <div class="rating-stars" aria-label="Rating ★★★★★">★★★★★</div>
+              <div class="price-compare">
+                <del>Rs. 3,625</del>
+                <strong>Rs. 2,900</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-img-wrap">
+              <span class="discount-tag">-20%</span>
+              <a href="product-detail.html">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKsxSyev2dKOk_EqSV2vZy_fqPb1n7PqCWrr1MV3EA9A&s=10"
+                  alt="Bhojpur Forged Heritage Blade" />
+              </a>
+              <button type="button" class="slide-cart-btn">Add to Cart</button>
+            </div>
+            <div class="shop-card-info">
+              <h3><a href="product-detail.html">Bhojpur Forged Heritage Blade</a></h3>
+              <div class="rating-stars" aria-label="Rating ★★★★☆">★★★★☆</div>
+              <div class="price-compare">
+                <del>Rs. 4,500</del>
+                <strong>Rs. 3,600</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-img-wrap">
+              <span class="discount-tag">-20%</span>
+              <a href="product-detail.html">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLPuHogQGUqcX2bWvaOZbxPBvHGB-cQWSbxHjUP2HHeg&s=10"
+                  alt="Embroidered Bengal Kantha Quilt" />
+              </a>
+              <button type="button" class="slide-cart-btn">Add to Cart</button>
+            </div>
+            <div class="shop-card-info">
+              <h3><a href="product-detail.html">Embroidered Bengal Kantha Quilt</a></h3>
+              <div class="rating-stars" aria-label="Rating ★★★★★">★★★★★</div>
+              <div class="price-compare">
+                <del>Rs. 2,800</del>
+                <strong>Rs. 2,250</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-img-wrap">
+              <span class="discount-tag">-20%</span>
+              <a href="product-detail.html">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRAaH1s_JAsl2BnUg5sbvmZRLX4fhgK2EA1JuUxCSQEw&s=10"
+                  alt="Mithila Folk Art Wall Plate" />
+              </a>
+              <button type="button" class="slide-cart-btn">Add to Cart</button>
+            </div>
+            <div class="shop-card-info">
+              <h3><a href="product-detail.html">Mithila Folk Art Wall Plate</a></h3>
+              <div class="rating-stars" aria-label="Rating ★★★★☆">★★★★☆</div>
+              <div class="price-compare">
+                <del>Rs. 1,800</del>
+                <strong>Rs. 1,450</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-img-wrap">
+              <span class="discount-tag">-20%</span>
+              <a href="product-detail.html">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2v70SEwxEr77inFoItY5BJ_7-OmC6ei7040R6p5G8Hw&s=10"
+                  alt="Traditional Brass Sukunda Lamp" />
+              </a>
+              <button type="button" class="slide-cart-btn">Add to Cart</button>
+            </div>
+            <div class="shop-card-info">
+              <h3><a href="product-detail.html">Traditional Brass Sukunda Lamp</a></h3>
+              <div class="rating-stars" aria-label="Rating ★★★★★">★★★★★</div>
+              <div class="price-compare">
+                <del>Rs. 2,060</del>
+                <strong>Rs. 1,650</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-img-wrap">
+              <span class="discount-tag">-20%</span>
+              <a href="product-detail.html">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQIlqQ4Z5nuNzg8giomr--KPRr_TyAxN7EuSGrvfy2Hw&s=10"
+                  alt="Handcrafted Jute Market Tote" />
+              </a>
+              <button type="button" class="slide-cart-btn">Add to Cart</button>
+            </div>
+            <div class="shop-card-info">
+              <h3><a href="product-detail.html">Handcrafted Jute Market Tote</a></h3>
+              <div class="rating-stars" aria-label="Rating ★★★★☆">★★★★☆</div>
+              <div class="price-compare">
+                <del>Rs. 1,100</del>
+                <strong>Rs. 880</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-img-wrap">
+              <span class="discount-tag">-20%</span>
+              <a href="product-detail.html">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQir10XwqRiqSTZT112-Kw2zk2BRhQemeY7rnry2iIBPg&s=10"
+                  alt="Jaipur Block-Print Cotton Wrap" />
+              </a>
+              <button type="button" class="slide-cart-btn">Add to Cart</button>
+            </div>
+            <div class="shop-card-info">
+              <h3><a href="product-detail.html">Jaipur Block-Print Cotton Wrap</a></h3>
+              <div class="rating-stars" aria-label="Rating ★★★★☆">★★★★☆</div>
+              <div class="price-compare">
+                <del>Rs. 1,750</del>
+                <strong>Rs. 1,400</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-img-wrap">
+              <span class="discount-tag">-20%</span>
+              <a href="product-detail.html">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyL-xyzI0oucPyIrwjBnNtD5lI4yWG-0MSQCRTfX329Q&s=10"
+                  alt="Himalayan Scroll Canvas Art" />
+              </a>
+              <button type="button" class="slide-cart-btn">Add to Cart</button>
+            </div>
+            <div class="shop-card-info">
+              <h3><a href="product-detail.html">Himalayan Scroll Canvas Art</a></h3>
+              <div class="rating-stars" aria-label="Rating ★★★★★">★★★★★</div>
+              <div class="price-compare">
+                <del>Rs. 5,500</del>
+                <strong>Rs. 4,400</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Flexbox Pagination -->
+        <nav class="pagination-bar" aria-label="Pagination">
+          <a href="#page-1" class="page-link active" aria-current="page">1</a>
+          <a href="#page-2" class="page-link">2</a>
+          <a href="#page-3" class="page-link">3</a>
+          <a href="#page-next" class="page-link">Next &rarr;</a>
+        </nav>
+      </section>
+    </div>
+  </main>
+
+  <!-- 4-Column CSS Grid Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section class="footer-col">
+          <h3>About ShopEase</h3>
+          <p>ShopEase celebrates South Asian artisans from Kathmandu, Patan, Bhaktapur, Palpa, and beyond with authentic
+            handmade textiles, metalware, and home decor.</p>
+          <p>New Road, Kathmandu, Nepal<br />+977-1-4220000 &bull; hello@shopease.np</p>
+        </section>
+
+        <section class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">All Handicrafts</a></li>
+            <li><a href="product-detail.html">Product Detail</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="checkout.html">Checkout &amp; Account</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-col">
+          <h3>Customer Service</h3>
+          <ul>
+            <li><a href="checkout.html">Track &amp; Manage Order</a></li>
+            <li><a href="cart.html">Free Delivery Over Rs. 2,000</a></li>
+            <li><a href="product-detail.html#panel-shipping">Returns &amp; Exchanges</a></li>
+            <li><a href="index.html#why-us">Artisan Authenticity Guarantee</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-col">
+          <h3>Newsletter Signup</h3>
+          <p>Get early access to seasonal craft drops and 10% off your first order.</p>
+          <form class="newsletter-box" action="#" method="get">
+            <label for="footer-email" class="sr-only">Email address</label>
+            <input id="footer-email" type="email" name="newsletterEmail" placeholder="you@example.com" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </section>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p>&copy; 2026 ShopEase South Asian Handicrafts. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

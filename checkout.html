@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout &amp; Account — ShopEase</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%239a3412%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2218%22%20fill%3D%22none%22%20stroke%3D%22%23fef3c7%22%20stroke-width%3D%224%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%226%22%20fill%3D%22%23d97706%22/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Scrolling Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Store Announcements">
+    <p class="scrolling-text">Free delivery over Rs. 2,000 across Nepal &bull; Handcrafted Pashmina, Dhaka &amp; Brassware &bull; Up to 25% Off Festive Craft Collection</p>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>ShopEase</span>
+      </a>
+
+      <form class="search-form" action="products.html" method="get" role="search">
+        <label for="site-search" class="sr-only">Search South Asian handicrafts</label>
+        <input id="site-search" class="search-input" type="search" name="q" placeholder="Search Pashmina, Dhaka, bowls..." />
+      </form>
+
+      <div class="nav-controls">
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="has-dropdown">
+              <a href="products.html">Categories &#9662;</a>
+              <ul class="dropdown-menu">
+                <li><a href="products.html">Pashmina &amp; Shawls</a></li>
+                <li><a href="products.html">Dhaka &amp; Handloom</a></li>
+                <li><a href="products.html">Singing Bowls &amp; Brass</a></li>
+                <li><a href="products.html">Terracotta &amp; Pottery</a></li>
+                <li><a href="products.html">Wood Carvings</a></li>
+              </ul>
+            </li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="product-detail.html">Featured Craft</a></li>
+            <li><a href="checkout.html" aria-current="page">Checkout</a></li>
+          </ul>
+        </nav>
+
+        <a href="cart.html" class="cart-link" aria-label="Shopping Cart with 3 items">
+          <span>Cart</span>
+          <span class="cart-badge">3</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-top-bar">
+      <h1>Checkout</h1>
+      <a href="cart.html" class="btn btn-outline">Back to Cart</a>
+    </div>
+
+    <!-- Returning Customer Login / Sign-Up Card -->
+    <section class="account-banner" aria-label="Returning Customer Account">
+      <div>
+        <h2>Returning customer?</h2>
+        <p>Sign in to use your saved delivery details or sign up for faster order tracking.</p>
+      </div>
+      <div class="account-btns">
+        <a href="#login-box" class="btn btn-dark">Log In</a>
+        <a href="#signup-box" class="btn btn-outline">Sign Up</a>
+      </div>
+    </section>
+
+    <!-- CSS :target Success Confirmation Box -->
+    <section id="order-confirmed" class="order-success-box" aria-live="polite">
+      <div class="success-tick" aria-hidden="true">&#10003;</div>
+      <h2>Order Placed Successfully!</h2>
+      <p>Thank you for supporting South Asian artisans with ShopEase. Your order reference is <strong>#SE-2026-841</strong>.</p>
+      <a href="index.html" class="btn btn-primary">Back to Home</a>
+    </section>
+
+    <div class="checkout-layout">
+      <form class="checkout-form" action="#order-confirmed" method="get">
+        <!-- Contact Details Fieldset -->
+        <fieldset class="checkout-fieldset">
+          <legend>Contact Details</legend>
+
+          <div class="field-group">
+            <label for="customer-name">Full Name</label>
+            <input id="customer-name" name="fullName" type="text" placeholder="Dipesh Shrestha" maxlength="80" required />
+          </div>
+
+          <div class="field-row">
+            <div class="field-group">
+              <label for="customer-email">Email Address</label>
+              <input id="customer-email" name="email" type="email" placeholder="name@example.com" maxlength="100" required />
+            </div>
+
+            <div class="field-group">
+              <label for="customer-phone">Phone Number</label>
+              <input id="customer-phone" name="phone" type="tel" placeholder="9800000000" pattern="[0-9]{10}" maxlength="10" required />
+              <span class="field-note">10-digit mobile number</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Shipping Address Fieldset -->
+        <fieldset class="checkout-fieldset">
+          <legend>Shipping Address</legend>
+
+          <div class="field-group">
+            <label for="province-select">Country / Province</label>
+            <select id="province-select" name="province" required>
+              <option value="">Choose Province / Region</option>
+              <option value="Bagmati Province, Nepal">Bagmati Province, Nepal</option>
+              <option value="Koshi Province, Nepal">Koshi Province, Nepal</option>
+              <option value="Gandaki Province, Nepal">Gandaki Province, Nepal</option>
+              <option value="Lumbini Province, Nepal">Lumbini Province, Nepal</option>
+              <option value="Madhesh Province, Nepal">Madhesh Province, Nepal</option>
+              <option value="Karnali Province, Nepal">Karnali Province, Nepal</option>
+              <option value="Sudurpashchim Province, Nepal">Sudurpashchim Province, Nepal</option>
+            </select>
+          </div>
+
+          <div class="field-row">
+            <div class="field-group">
+              <label for="city-input">City / Municipality</label>
+              <input id="city-input" name="city" type="text" placeholder="Kathmandu" maxlength="60" required />
+            </div>
+
+            <div class="field-group">
+              <label for="postal-input">Postal Code</label>
+              <input id="postal-input" name="postalCode" type="number" min="1000" max="99999" placeholder="44600" required />
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="street-input">Street / Tole &amp; House No.</label>
+            <input id="street-input" name="street" type="text" placeholder="New Road, Ward 22" maxlength="120" required />
+          </div>
+        </fieldset>
+
+        <!-- Payment Method Fieldset -->
+        <fieldset class="checkout-fieldset">
+          <legend>Payment Method</legend>
+
+          <div class="payment-list">
+            <label class="payment-choice">
+              <input type="radio" name="payment" value="cod" checked required />
+              <span>Cash on Delivery</span>
+            </label>
+            <label class="payment-choice">
+              <input type="radio" name="payment" value="esewa" required />
+              <span>eSewa</span>
+            </label>
+            <label class="payment-choice">
+              <input type="radio" name="payment" value="khalti" required />
+              <span>Khalti</span>
+            </label>
+            <label class="payment-choice">
+              <input type="radio" name="payment" value="card" required />
+              <span>Card (Debit / Credit)</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn btn-primary">Place Order</button>
+      </form>
+
+      <!-- CSS Grid Order Summary -->
+      <aside class="summary-grid-box" aria-label="Checkout Order Summary">
+        <h2>Order Summary</h2>
+
+        <span class="summary-label">Pure Himalayan Pashmina Shawl (&times;1)</span>
+        <span class="summary-val">Rs. 4,800</span>
+
+        <span class="summary-label">Handloom Palpa Dhaka Shawl (&times;1)</span>
+        <span class="summary-val">Rs. 1,850</span>
+
+        <span class="summary-label">Bhaktapur Terracotta Planter (&times;1)</span>
+        <span class="summary-val">Rs. 950</span>
+
+        <span class="summary-label">Shipping</span>
+        <span class="summary-val">Free</span>
+
+        <span class="summary-label">Coupon Discount</span>
+        <span class="summary-discount">-Rs. 760</span>
+
+        <hr class="summary-rule" />
+
+        <span class="summary-total-lbl">Total Due</span>
+        <span class="summary-total-val">Rs. 6,840</span>
+      </aside>
+    </div>
+  </main>
+
+  <!-- 4-Column CSS Grid Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section class="footer-col">
+          <h3>About ShopEase</h3>
+          <p>ShopEase celebrates South Asian artisans from Kathmandu, Patan, Bhaktapur, Palpa, and beyond with authentic handmade textiles, metalware, and home decor.</p>
+          <p>New Road, Kathmandu, Nepal<br />+977-1-4220000 &bull; hello@shopease.np</p>
+        </section>
+
+        <section class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">All Handicrafts</a></li>
+            <li><a href="product-detail.html">Product Detail</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="checkout.html">Checkout &amp; Account</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-col">
+          <h3>Customer Service</h3>
+          <ul>
+            <li><a href="checkout.html">Track &amp; Manage Order</a></li>
+            <li><a href="cart.html">Free Delivery Over Rs. 2,000</a></li>
+            <li><a href="product-detail.html#panel-shipping">Returns &amp; Exchanges</a></li>
+            <li><a href="index.html#why-us">Artisan Authenticity Guarantee</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-col">
+          <h3>Newsletter Signup</h3>
+          <p>Get early access to seasonal craft drops and 10% off your first order.</p>
+          <form class="newsletter-box" action="#" method="get">
+            <label for="footer-email" class="sr-only">Email address</label>
+            <input id="footer-email" type="email" name="newsletterEmail" placeholder="you@example.com" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </section>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p>&copy; 2026 ShopEase South Asian Handicrafts. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

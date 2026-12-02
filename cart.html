@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Cart — ShopEase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Top Scrolling Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Store Announcements">
+    <p class="scrolling-text">Free delivery over Rs. 2,000 across Nepal &bull; Handcrafted Pashmina, Dhaka &amp;
+      Brassware &bull; Up to 25% Off Festive Craft Collection</p>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>ShopEase</span>
+      </a>
+
+      <form class="search-form" action="products.html" method="get" role="search">
+        <label for="site-search" class="sr-only">Search South Asian handicrafts</label>
+        <input id="site-search" class="search-input" type="search" name="q"
+          placeholder="Search Pashmina, Dhaka, bowls..." />
+      </form>
+
+      <div class="nav-controls">
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="has-dropdown">
+              <a href="products.html">Categories &#9662;</a>
+              <ul class="dropdown-menu">
+                <li><a href="products.html">Pashmina &amp; Shawls</a></li>
+                <li><a href="products.html">Dhaka &amp; Handloom</a></li>
+                <li><a href="products.html">Singing Bowls &amp; Brass</a></li>
+                <li><a href="products.html">Terracotta &amp; Pottery</a></li>
+                <li><a href="products.html">Wood Carvings</a></li>
+              </ul>
+            </li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="product-detail.html">Featured Craft</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
+        </nav>
+
+        <a href="cart.html" class="cart-link" aria-label="Shopping Cart with 3 items">
+          <span>Cart</span>
+          <span class="cart-badge">3</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-top-bar">
+      <h1>Your Shopping Cart</h1>
+      <a href="products.html" class="btn btn-outline">Continue Shopping</a>
+    </div>
+
+    <div class="cart-grid">
+      <!-- Cart Table + Coupon Form -->
+      <section class="cart-card" aria-label="Cart Items">
+        <div class="table-scroll-wrap">
+          <table class="cart-table">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Subtotal</th>
+                <th>Remove</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="cart-prod-cell-wrap" data-label="Product">
+                  <div class="cart-prod-box">
+                    <img
+                      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe6orWFQtlBgFxvP4Ym5oYClDXhd36oru9MqxsGe1NfQ&s=10"
+                      alt="Pure Himalayan Pashmina Shawl" />
+                    <div>
+                      <h2>Pure Himalayan Pashmina Shawl</h2>
+                      <p>Saffron Gold &bull; Classic</p>
+                    </div>
+                  </div>
+                </td>
+                <td data-label="Price"><strong>Rs. 4,800</strong></td>
+                <td data-label="Quantity">
+                  <label for="qty-1" class="sr-only">Quantity for Pure Himalayan Pashmina Shawl</label>
+                  <input id="qty-1" class="cart-qty-input" type="number" min="1" max="20" value="1" />
+                </td>
+                <td data-label="Subtotal"><strong>Rs. 4,800</strong></td>
+                <td data-label="Remove">
+                  <button type="button" class="remove-item-btn">Remove</button>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="cart-prod-cell-wrap" data-label="Product">
+                  <div class="cart-prod-box">
+                    <img
+                      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2Lefp3xAYTuDNlvLMsVlJeEWkjsfhTDnhRL6CIaJ_eg&s=10"
+                      alt="Handloom Palpa Dhaka Shawl" />
+                    <div>
+                      <h2>Handloom Palpa Dhaka Shawl</h2>
+                      <p>Crimson &amp; Black Pattern</p>
+                    </div>
+                  </div>
+                </td>
+                <td data-label="Price"><strong>Rs. 1,850</strong></td>
+                <td data-label="Quantity">
+                  <label for="qty-2" class="sr-only">Quantity for Handloom Palpa Dhaka Shawl</label>
+                  <input id="qty-2" class="cart-qty-input" type="number" min="1" max="20" value="1" />
+                </td>
+                <td data-label="Subtotal"><strong>Rs. 1,850</strong></td>
+                <td data-label="Remove">
+                  <button type="button" class="remove-item-btn">Remove</button>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="cart-prod-cell-wrap" data-label="Product">
+                  <div class="cart-prod-box">
+                    <img
+                      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO_FgsCkgMGn5U7H1zGAC3hDCEUdsLLyHXmuxyryYaXQ&s"
+                      alt="Bhaktapur Terracotta Planter" />
+                    <div>
+                      <h2>Bhaktapur Terracotta Planter</h2>
+                      <p>Natural Clay Finish</p>
+                    </div>
+                  </div>
+                </td>
+                <td data-label="Price"><strong>Rs. 950</strong></td>
+                <td data-label="Quantity">
+                  <label for="qty-3" class="sr-only">Quantity for Bhaktapur Terracotta Planter</label>
+                  <input id="qty-3" class="cart-qty-input" type="number" min="1" max="20" value="1" />
+                </td>
+                <td data-label="Subtotal"><strong>Rs. 950</strong></td>
+                <td data-label="Remove">
+                  <button type="button" class="remove-item-btn">Remove</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <form class="coupon-row" action="#" method="get">
+          <label for="coupon-code" class="sr-only">Coupon code</label>
+          <input id="coupon-code" class="coupon-field" type="text" name="coupon"
+            placeholder="Enter coupon code (e.g. CRAFT10)" />
+          <button type="submit" class="btn btn-dark">Apply</button>
+        </form>
+      </section>
+
+      <!-- Sticky Order Summary Box -->
+      <aside class="summary-grid-box cart-summary-sticky" aria-label="Order Summary">
+        <h2>Order Summary</h2>
+
+        <span class="summary-label">Subtotal</span>
+        <span class="summary-val">Rs. 7,600</span>
+
+        <span class="summary-label">Shipping</span>
+        <span class="summary-val">Free (Over Rs. 2,000)</span>
+
+        <span class="summary-label">Discount</span>
+        <span class="summary-discount">-Rs. 760</span>
+
+        <hr class="summary-rule" />
+
+        <span class="summary-total-lbl">Total</span>
+        <span class="summary-total-val">Rs. 6,840</span>
+
+        <a href="checkout.html" class="btn btn-primary summary-cta">Proceed to Checkout</a>
+      </aside>
+    </div>
+  </main>
+
+  <!-- 4-Column CSS Grid Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section class="footer-col">
+          <h3>About ShopEase</h3>
+          <p>ShopEase celebrates South Asian artisans from Kathmandu, Patan, Bhaktapur, Palpa, and beyond with authentic
+            handmade textiles, metalware, and home decor.</p>
+          <p>New Road, Kathmandu, Nepal<br />+977-1-4220000 &bull; hello@shopease.np</p>
+        </section>
+
+        <section class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">All Handicrafts</a></li>
+            <li><a href="product-detail.html">Product Detail</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="checkout.html">Checkout &amp; Account</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-col">
+          <h3>Customer Service</h3>
+          <ul>
+            <li><a href="checkout.html">Track &amp; Manage Order</a></li>
+            <li><a href="cart.html">Free Delivery Over Rs. 2,000</a></li>
+            <li><a href="product-detail.html#panel-shipping">Returns &amp; Exchanges</a></li>
+            <li><a href="index.html#why-us">Artisan Authenticity Guarantee</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-col">
+          <h3>Newsletter Signup</h3>
+          <p>Get early access to seasonal craft drops and 10% off your first order.</p>
+          <form class="newsletter-box" action="#" method="get">
+            <label for="footer-email" class="sr-only">Email address</label>
+            <input id="footer-email" type="email" name="newsletterEmail" placeholder="you@example.com" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </section>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p>&copy; 2026 ShopEase South Asian Handicrafts. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

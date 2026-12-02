@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase — South Asian Handicrafts Store</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Top Scrolling Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Store Announcements">
+    <p class="scrolling-text">Free delivery over Rs. 2,000 across Nepal &bull; Handcrafted Pashmina, Dhaka &amp;
+      Brassware &bull; Up to 25% Off Festive Craft Collection</p>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>ShopEase</span>
+      </a>
+
+      <form class="search-form" action="products.html" method="get" role="search">
+        <label for="site-search" class="sr-only">Search South Asian handicrafts</label>
+        <input id="site-search" class="search-input" type="search" name="q"
+          placeholder="Search Pashmina, Dhaka, bowls..." />
+      </form>
+
+      <div class="nav-controls">
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li class="has-dropdown">
+              <a href="products.html">Categories &#9662;</a>
+              <ul class="dropdown-menu">
+                <li><a href="products.html">Pashmina &amp; Shawls</a></li>
+                <li><a href="products.html">Dhaka &amp; Handloom</a></li>
+                <li><a href="products.html">Singing Bowls &amp; Brass</a></li>
+                <li><a href="products.html">Terracotta &amp; Pottery</a></li>
+                <li><a href="products.html">Wood Carvings</a></li>
+              </ul>
+            </li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="product-detail.html">Featured Craft</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
+        </nav>
+
+        <a href="cart.html" class="cart-link" aria-label="Shopping Cart with 3 items">
+          <span>Cart</span>
+          <span class="cart-badge">3</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Animated Hero Banner -->
+    <section class="hero-section" aria-label="Seasonal Sale">
+      <div class="hero-inner">
+        <span class="hero-tag">Heritage Craft Festival &bull; Up to 25% Off</span>
+        <h1>Authentic South Asian Handicrafts</h1>
+        <p>Handwoven Himalayan Pashmina, Palpa Dhaka weaves, hand-hammered Patan singing bowls, and carved wood decor
+          crafted by master artisans.</p>
+        <a href="products.html" class="btn btn-accent">Shop Now</a>
+      </div>
+    </section>
+
+    <!-- Shop by Category (Flexbox Row of 6 Round Images) -->
+    <section class="section-block container" aria-labelledby="cat-heading">
+      <div class="section-heading">
+        <h2 id="cat-heading">Shop by Category</h2>
+        <a href="products.html" class="btn btn-outline">View All</a>
+      </div>
+      <div class="category-row">
+        <a href="products.html" class="category-pill">
+          <div class="category-circle"><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQir10XwqRiqSTZT112-Kw2zk2BRhQemeY7rnry2iIBPg&s=10"
+              alt="Pashmina Shawls" /></div>
+          <span>Pashmina</span>
+        </a>
+        <a href="products.html" class="category-pill">
+          <div class="category-circle"><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyh48PEYITAV6p4MaRCzO48Y218FJ7Gsah1t-IBhmVBw&s=10"
+              alt="Dhaka Textiles" /></div>
+          <span>Dhaka Weaves</span>
+        </a>
+        <a href="products.html" class="category-pill">
+          <div class="category-circle"><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDr2JqP3WN9tR-wYRewIOGN_XavDMxAmTM8GoNFQc-bQ&s=10"
+              alt="Singing Bowls" /></div>
+          <span>Singing Bowls</span>
+        </a>
+        <a href="products.html" class="category-pill">
+          <div class="category-circle"><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaBYqjqLjsdJHsTZFNQS2LGBxqYzNzQlN4WRs-KP05gg&s=10"
+              alt="Terracotta Pottery" /></div>
+          <span>Pottery</span>
+        </a>
+        <a href="products.html" class="category-pill">
+          <div class="category-circle"><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq_C59VL3X2z_S4RzV8lTFJ1Y7Jl68gLPGmJiToK8DAg&s=10"
+              alt="Wood Carvings" /></div>
+          <span>Wood Craft</span>
+        </a>
+        <a href="products.html" class="category-pill">
+          <div class="category-circle"><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKsxSyev2dKOk_EqSV2vZy_fqPb1n7PqCWrr1MV3EA9A&s=10"
+              alt="Brassware" /></div>
+          <span>Brassware</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Featured Products (8 Cards in CSS Grid) -->
+    <section class="section-block container" aria-labelledby="featured-heading">
+      <div class="section-heading">
+        <h2 id="featured-heading">Featured Products</h2>
+        <a href="products.html" class="btn btn-outline">Browse Catalog</a>
+      </div>
+      <div class="featured-grid">
+        <article class="home-product-card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe6orWFQtlBgFxvP4Ym5oYClDXhd36oru9MqxsGe1NfQ&s=10"
+            alt="Pure Himalayan Pashmina Shawl" class="home-product-img" />
+          <div class="home-product-body">
+            <span class="craft-chip">Textiles</span>
+            <h3>Pure Himalayan Pashmina Shawl</h3>
+            <div class="home-price-row">
+              <span>Rs. 4,800</span>
+              <a href="product-detail.html">Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="home-product-card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2Lefp3xAYTuDNlvLMsVlJeEWkjsfhTDnhRL6CIaJ_eg&s=10"
+            alt="Handloom Palpa Dhaka Shawl" class="home-product-img" />
+          <div class="home-product-body">
+            <span class="craft-chip">Handloom</span>
+            <h3>Handloom Palpa Dhaka Shawl</h3>
+            <div class="home-price-row">
+              <span>Rs. 1,850</span>
+              <a href="product-detail.html">Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="home-product-card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-KyIDoGhXlHuDNpWK3_mcZ8LcsXsSTlGdY5Jc97sFcQ&s=10"
+            alt="Patan 7-Metal Singing Bowl" class="home-product-img" />
+          <div class="home-product-body">
+            <span class="craft-chip">Metalwork</span>
+            <h3>Patan 7-Metal Singing Bowl</h3>
+            <div class="home-price-row">
+              <span>Rs. 3,400</span>
+              <a href="product-detail.html">Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="home-product-card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO_FgsCkgMGn5U7H1zGAC3hDCEUdsLLyHXmuxyryYaXQ&s"
+            alt="Bhaktapur Terracotta Clay Planter" class="home-product-img" />
+          <div class="home-product-body">
+            <span class="craft-chip">Pottery</span>
+            <h3>Bhaktapur Pottery</h3>
+            <div class="home-price-row">
+              <span>Rs. 950</span>
+              <a href="product-detail.html">Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="home-product-card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM8ql5q3_jAKRf0Q6aJuHsUvIDhHStIhVqlJjwMYXh5w&s=10"
+            alt="Hand-Carved Sal Wood Mandala" class="home-product-img" />
+          <div class="home-product-body">
+            <span class="craft-chip">Wood Carving</span>
+            <h3>Hand-Carved Sal Wood Mandala</h3>
+            <div class="home-price-row">
+              <span>Rs. 2,900</span>
+              <a href="product-detail.html">Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="home-product-card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLPuHogQGUqcX2bWvaOZbxPBvHGB-cQWSbxHjUP2HHeg&s=10"
+            alt="Embroidered Kantha Throw" class="home-product-img" />
+          <div class="home-product-body">
+            <span class="craft-chip">Embroidery</span>
+            <h3>Embroidered Kantha Throw</h3>
+            <div class="home-price-row">
+              <span>Rs. 2,250</span>
+              <a href="product-detail.html">Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="home-product-card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRAaH1s_JAsl2BnUg5sbvmZRLX4fhgK2EA1JuUxCSQEw&s=10"
+            alt="Mithila Painted Wall Plate" class="home-product-img" />
+          <div class="home-product-body">
+            <span class="craft-chip">Folk Art</span>
+            <h3>Mithila Painted Wall Plate</h3>
+            <div class="home-price-row">
+              <span>Rs. 1,450</span>
+              <a href="product-detail.html">Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="home-product-card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2v70SEwxEr77inFoItY5BJ_7-OmC6ei7040R6p5G8Hw&s=10"
+            alt="Traditional Brass Oil Lamp" class="home-product-img" />
+          <div class="home-product-body">
+            <span class="craft-chip">Brassware</span>
+            <h3>Traditional Brass Oil Lamp</h3>
+            <div class="home-price-row">
+              <span>Rs. 1,650</span>
+              <a href="product-detail.html">Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Promotional Section laid out with grid-template-areas -->
+    <section class="section-block container" aria-label="Special Collections">
+      <div class="promo-areas">
+        <div class="promo-tile promo-main-tile">
+          <div>
+            <span class="craft-chip">Artisan Spotlight</span>
+            <h3>Himalayan Loom</h3>
+            <p>Direct-from-workshop pieces crafted in small batches across Nepal and South Asia.</p>
+            <a href="products.html" class="btn btn-primary">Explore Collection</a>
+          </div>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyL-xyzI0oucPyIrwjBnNtD5lI4yWG-0MSQCRTfX329Q&s=10"
+            alt="Himalayan loom and metalwork collection" />
+        </div>
+
+        <div class="promo-tile promo-side-a">
+          <div>
+            <span class="craft-chip">Save 20%</span>
+            <h3>Festive Dhaka &amp; Pashmina</h3>
+            <p>Timeless wraps and weaves for gifting.</p>
+            <a href="products.html" class="btn btn-outline">Shop Textiles</a>
+          </div>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQIlqQ4Z5nuNzg8giomr--KPRr_TyAxN7EuSGrvfy2Hw&s=10"
+            alt="Palpa Dhaka Textile" />
+        </div>
+
+        <div class="promo-tile promo-side-b">
+          <div>
+            <span class="craft-chip">Free Shipping Over Rs. 2,000</span>
+            <h3>Home Decor &amp; Pottery</h3>
+            <p>Earthy clay, brass, and wood accents.</p>
+            <a href="products.html" class="btn btn-dark">Shop Decor</a>
+          </div>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWMOgzELgoNM_neHH6FRmITefxIqqqOVV2MGthQ1xjKQ&s=10"
+            alt="Bhaktapur Terracotta Pottery" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Row -->
+    <section id="why-us" class="section-block container" aria-labelledby="why-heading">
+      <div class="section-heading">
+        <h2 id="why-heading">Why Choose ShopEase</h2>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-icon" aria-hidden="true">&#10003;</div>
+          <div>
+            <h3>Free Delivery</h3>
+            <p>Complimentary shipping on orders over Rs. 2,000.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon" aria-hidden="true">&#128274;</div>
+          <div>
+            <h3>Secure Payment</h3>
+            <p>Safe local wallets, card options, and Cash on Delivery.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon" aria-hidden="true">24/7</div>
+          <div>
+            <h3>24/7 Support</h3>
+            <p>Dedicated assistance for orders and sizing inquiries.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon" aria-hidden="true">&#8634;</div>
+          <div>
+            <h3>Easy Returns</h3>
+            <p>Simple 7-day returns on unused items in original packaging.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 4-Column CSS Grid Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section class="footer-col">
+          <h3>About ShopEase</h3>
+          <p>ShopEase celebrates South Asian artisans from Kathmandu, Patan, Bhaktapur, Palpa, and beyond with authentic
+            handmade textiles, metalware, and home decor.</p>
+          <p>New Road, Kathmandu, Nepal<br />+977-1-4220000 &bull; hello@shopease.np</p>
+        </section>
+
+        <section class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">All Handicrafts</a></li>
+            <li><a href="product-detail.html">Product Detail</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="checkout.html">Checkout &amp; Account</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-col">
+          <h3>Customer Service</h3>
+          <ul>
+            <li><a href="checkout.html">Track &amp; Manage Order</a></li>
+            <li><a href="cart.html">Free Delivery Over Rs. 2,000</a></li>
+            <li><a href="product-detail.html#panel-shipping">Returns &amp; Exchanges</a></li>
+            <li><a href="index.html#why-us">Artisan Authenticity Guarantee</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-col">
+          <h3>Newsletter Signup</h3>
+          <p>Get early access to seasonal craft drops and 10% off your first order.</p>
+          <form class="newsletter-box" action="#" method="get">
+            <label for="footer-email" class="sr-only">Email address</label>
+            <input id="footer-email" type="email" name="newsletterEmail" placeholder="you@example.com" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </section>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p>&copy; 2026 ShopEase South Asian Handicrafts. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
